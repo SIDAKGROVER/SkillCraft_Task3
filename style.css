@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --background-color: #12181B;
+    --board-color: #1F262A;
+    --cell-color: #2c3e50;
+    --player-x-color: #09C372;
+    --player-o-color: #498AFB;
+    --tie-color: #A8BFC9;
+    --text-color: #FFFFFF;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+main {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.display {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.display-player {
+    font-weight: bold;
+}
+
+.playerX {
+    color: var(--player-x-color);
+}
+
+.playerO {
+    color: var(--player-o-color);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 20px;
+    background-color: var(--board-color);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.cell {
+    background-color: var(--cell-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cell:hover {
+    background-color: #3a536e;
+}
+
+.announcer {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.hide {
+    display: none;
+}
+
+#restartButton {
+    background-color: #498AFB;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#restartButton:hover {
+    background-color: #3a75e0;
+    transform: translateY(-2px);
+}
